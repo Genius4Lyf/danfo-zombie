@@ -6,4 +6,4 @@ All third-party art here is CC0 1.0 (public domain dedication), so it can be use
 - **Plaster, concrete and brick surfaces:** [Poly Haven](https://polyhaven.com) scans by Rob Tuytel, Amal Kumar and Dimitrios Savva, from the `fitout-assets` npm package. They are layered into the building, shop and pavement textures.
 - **Everything else:** the vehicles, guns, road, signs, sounds, music and motion were made for this game.
 
-Code library: [three.js](https://threejs.org) (MIT). Fonts: Saira and Bowlby One (SIL Open Font License).
+Code library: [three.js](https://threejs.org) (MIT), included in `public/vendor/`. Fonts: Saira and Bowlby One (SIL Open Font License).
